@@ -1,0 +1,5 @@
+First_Name,Sur-name,Contact_Details,Alternative_Contact,Current Status,Property Choice,Random Column
+John,Doe,john.doe@example.com,9876543210,Looking to buy,meridian_tower,Some extra info
+Alice,Smith,"alice.smith@example.com, secondary@example.com",111-222-3333,Not interested,eden_park,Has two emails
+Missing,Contact,,,,bad lead,,No email or phone
+Bob,Jones,bob@example.com,444-555-6666,Follow up next week,unknown_project,Standard lead
