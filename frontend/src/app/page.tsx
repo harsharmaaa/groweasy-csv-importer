@@ -64,7 +64,8 @@ export default function Home() {
     
     try {
       // Send the already parsed JSON records to the backend for AI mapping
-      const response = await fetch('http://localhost:5000/api/import', {
+      const apiUrl = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000';
+      const response = await fetch(`${apiUrl}/api/import`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ records })
